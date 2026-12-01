@@ -1,0 +1,21 @@
+{
+  "model": "Ridge Regression",
+  "r2_test": 0.454,
+  "mae_test": 42.8,
+  "n_train": 353,
+  "n_test": 89,
+  "features": [
+    "age",
+    "sex",
+    "bmi",
+    "bp",
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+  ],
+  "target_min": 25.0,
+  "target_max": 346.0
+}
